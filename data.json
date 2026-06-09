@@ -1,0 +1,98 @@
+[
+  {
+    "title": "The Ultimate Google Ads Training Course",
+    "price": "100",
+    "img": "./src/1.jpg",
+    "type": "Marketing",
+    "color": "#03CEA4",
+    "creator": "Jerome Bell"
+  },
+  {
+    "title": "Product Management Fundamentals",
+    "price": "480",
+    "img": "./src/2.jpg",
+    "type": "Management",
+    "color": "#5A87FC",
+    "creator": "Marvin McKinney"
+  },
+  {
+    "title": "HR  Management and Analytics",
+    "price": "200",
+    "img": "./src/3.jpg",
+    "type": "HR & Recruiting",
+    "color": "#F89828",
+    "creator": "Leslie Alexander Li"
+  },
+  {
+    "title": "Brand Management & PR Communications",
+    "price": "530",
+    "img": "./src/4.jpg",
+    "type": "Marketing",
+    "color": "#03CEA4",
+    "creator": "Kristin Watson"
+  },
+  {
+    "title": "Graphic Design Basic",
+    "price": "500",
+    "img": "./src/5.jpg",
+    "type": "Design",
+    "color": "#F52F6E",
+    "creator": "Guy Hawkins"
+  },
+  {
+    "title": "Business Development Management",
+    "price": "400",
+    "img": "./src/6.jpg",
+    "type": "Management",
+    "color": "#5A87FC",
+    "creator": "Dianne Russell"
+  },
+  {
+    "title": "High load Software Architecture",
+    "price": "600",
+    "img": "./src/7.jpg",
+    "type": "Development",
+    "color": "#7772F1",
+    "creator": "Brooklyn Simmons"
+  },
+  {
+    "title": "Human Resources – Selection and Recruitment",
+    "price": "150",
+    "img": "./src/8.jpg",
+    "type": "HR & Recruiting",
+    "color": "#F89828",
+    "creator": "Kathryn Murphy"
+  },
+  {
+    "title": "User Experience. Human-centered Design",
+    "price": "240",
+    "img": "./src/9.jpg",
+    "type": "Design",
+    "color": "#F52F6E",
+    "creator": "Cody Fisher"
+  },
+  {
+    "title": "The Ultimate Google Ads Training Course",
+    "price": "100",
+    "img": "./src/1.jpg",
+    "type": "Marketing",
+    "color": "#03CEA4",
+    "creator": "Jerome Bell"
+  },
+  {
+    "title": "Product Management Fundamentals",
+    "price": "480",
+    "img": "./src/2.jpg",
+    "type": "Management",
+    "color": "#5A87FC",
+    "creator": "Marvin McKinney"
+  },
+  {
+    "title": "HR  Management and Analytics",
+    "price": "200",
+    "img": "./src/3.jpg",
+    "type": "HR & Recruiting",
+    "color": "#F89828",
+    "creator": "Leslie Alexander Li"
+  }
+]
