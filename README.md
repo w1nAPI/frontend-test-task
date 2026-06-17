@@ -18,3 +18,6 @@
 
 ## Figma
 Figma: https://www.figma.com/design/iuXLXifXgv4ZCzad0KeYKr/Test-Task?node-id=2249-2299&t=ZfRqWV9FFI0mXO6y-0
+
+## Vercel
+Vercel: https://ip-kozyrev-artem-sergeevich.vercel.app
